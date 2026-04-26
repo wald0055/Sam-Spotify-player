@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>For You 🎧</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
@@ -180,8 +181,33 @@ body {
     width: 100%;
   }
 
-  #seekBar::-webkit-slider-thumb {
+  #seekBar {
+  width: 100%;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  background: #333;
+  border-radius: 5px;
+}
+
+/* TRACK (the line) */
+#seekBar::-webkit-slider-runnable-track {
+  height: 4px;
+  background: #333;
+  border-radius: 5px;
+}
+
+/* THUMB (the circle) */
+#seekBar::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
   background: #1db954;
+  border-radius: 50%;
+  cursor: pointer;
+  margin-top: -4px; /* aligns thumb with track */
 }
 
   .volume {
