@@ -45,6 +45,7 @@ body::before {
   flex: 1;
   padding: 25px;
   overflow-y: auto;
+  padding-bottom: 180px;
 }
 
 .header {
@@ -247,6 +248,27 @@ body::before {
     padding: 8px;
   }
 }
+
+@media (max-width: 768px) {
+  .main {
+    padding-bottom: 220px; /* 👈 bigger for stacked player */
+  }
+  .sidebar {
+    position: sticky;   /* 👈 makes it stick */
+    top: 0;
+    z-index: 1000;
+
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(0,0,0,0.85);
+    backdrop-filter: blur(10px);
+
+    padding: 10px 15px;
+  }
+}
 </style>
 </head>
 
@@ -351,6 +373,18 @@ const songs = [
     artist: "Noah Kahan",
     src: "songs/everywhere.mp3",
     cover: "covers/cover3.jpg"
+  },
+  {
+    title: "Maine",
+    artist: "Noah Kahan",
+    src: "songs/maine.mp3",
+    cover: "covers/cover9.jpg"
+  },
+   {
+    title: "Animal",
+    artist: "Noah Kahan",
+    src: "songs/animal.mp3",
+    cover: "covers/cover10.jpg"
   },
 ];
 
